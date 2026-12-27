@@ -1,2 +1,4 @@
 # ravenshare-tv-apks
-RavenShare TV / Fire Stick — versión gratuita para recibir
+
+RavenShare TV / Fire Stick — free receiver app
+
